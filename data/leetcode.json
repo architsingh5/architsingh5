@@ -1,25 +1,25 @@
 {
   "username": "architsingh5",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "solved": 821,
   "acceptance": 69.4,
-  "ranking": 66521,
+  "ranking": 66821,
   "badges": 16,
   "difficulty": [
     {
       "name": "Easy",
       "solved": 299,
-      "total": 980
+      "total": 982
     },
     {
       "name": "Medium",
       "solved": 446,
-      "total": 2162
+      "total": 2166
     },
     {
       "name": "Hard",
       "solved": 76,
-      "total": 1000
+      "total": 1003
     }
   ],
   "languages": [
